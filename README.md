@@ -24,6 +24,15 @@ Each particle carries stress, thermal-stress and heat dipoles. Their effective f
 | `app_ve.py` | Damping designs (SiC and viscoelastic particles) under a train of loads. |
 | `app_transient.py` | Transient temperature field and thermal deformation of a locally heated beam, without and with interactions. Figures: `p3_figs_transient.py`. |
 
+## Comparison with experiments (`experiments/`)
+Glass spheres in epoxy, measured Young's modulus and Poisson's ratio up to 50 vol% (J. C. Smith, J. Res. NBS 80A (1976) 45-49).
+| file | content |
+|---|---|
+| `smith_data.py` | The measured data (both series) and the constituent properties. |
+| `smith_model.py` | Non-interacting and Mori-Tanaka estimates; random hard-sphere packings; the interaction system on a spherical sample and the effective stiffness. |
+| `run_random.py` | Interaction model on random packings, e.g. `python run_random.py 0.05 1500 2` (aged) and `python run_random.py 0.05 1500 1 2.68` (fresh). |
+| `smith_fig.py` | Figure `figures/experiments_smith.pdf` and error statistics `smith_errors.json`. |
+
 ## Finite-element references and figures
 - `fe_pairs.py`, `run_pairs.py`, `compare_pairs.py`: pairs and clusters of particles.
 - `fe_slice.py`: beam-section slices.
