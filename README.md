@@ -33,6 +33,15 @@ Glass spheres in epoxy, measured Young's modulus and Poisson's ratio up to 50 vo
 | `run_random.py` | Interaction model on random packings, e.g. `python run_random.py 0.05 1500 2` (aged) and `python run_random.py 0.05 1500 1 2.68` (fresh). |
 | `smith_fig.py` | Figure `figures/experiments_smith.pdf` and error statistics `smith_errors.json`. |
 
+Spherical pores on SC/BCC/FCC lattices in printed ABS (Kowalczyk-Gajewska et al., Arch. Civ. Mech. Eng. 24 (2024) 34).
+| file | content |
+|---|---|
+| `pores_model.py` | Lattice samples, interaction system, directional Young's moduli. |
+| `pores_run.py` | Model, Mori-Tanaka and measured values for every tested specimen (`pores_results.json`). |
+| `pores_curves.py` | Model curves for each lattice (`pores_curves.json`). |
+| `pores_fe.py` | Resolved unit cells (loading along the cube edge), `pores_fe.json`. |
+| `pores_fig.py` | Figure `figures/experiments_pores.pdf`. |
+
 ## Finite-element references and figures
 - `fe_pairs.py`, `run_pairs.py`, `compare_pairs.py`: pairs and clusters of particles.
 - `fe_slice.py`: beam-section slices.
